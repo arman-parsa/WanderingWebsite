@@ -20,7 +20,7 @@ export const SITE_SUBJECTS = [
 ];
 /** Social links — shown until Site Settings has its own (and used for JSON-LD). */
 export const SOCIAL_LINKS: { platform: string; url: string }[] = [
-  { platform: 'Instagram', url: 'https://www.instagram.com/armanparsa_/' },
+  { platform: 'Instagram', url: 'https://www.instagram.com/armanwanders/' },
   { platform: 'TikTok', url: 'https://www.tiktok.com/@armanparsa_' },
   { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/armanparsa-/' },
   { platform: 'Substack', url: 'https://armanparsa.substack.com' },
